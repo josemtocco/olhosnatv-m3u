@@ -29,6 +29,9 @@ https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-evange
 #EXTINF:0 type="playlist" tvg-name="Faroestes",Faroestes
 #EXTSIZE:medium
 https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-faroestes.m3u
+#EXTINF:0 type="playlist" tvg-name="Filmes Gospel",Filmes Gospel
+#EXTSIZE:medium
+https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-filmes-gospel.m3u
 #EXTINF:0 type="playlist" tvg-name="Filmes",Filmes
 #EXTSIZE:medium
 https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-filmes.m3u
