@@ -20,6 +20,9 @@ https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-docume
 #EXTINF:0 type="playlist" tvg-name="Educativos",Educativos
 #EXTSIZE:medium
 https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-educativos.m3u
+#EXTINF:0 type="playlist" tvg-name="Esportes",Esportes
+#EXTSIZE:medium
+https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-esportes.m3u
 #EXTINF:0 type="playlist" tvg-name="Evangélicos",Evangélicos
 #EXTSIZE:medium
 https://raw.githubusercontent.com/josemtocco/olhosnatv-m3u/main/categoria-evangelicos.m3u
