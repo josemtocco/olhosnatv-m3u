@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "https://www.olhosnatv.com.br/",
-  "updated_at": "2027-01-02T05:17:59.129562+00:00",
+  "updated_at": "2027-01-02T13:16:16.772309+00:00",
   "channels": [
     {
       "id": "ec1ec7d3e7c31626",
@@ -14,7 +14,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-coop-sc.html",
       "stream_url": "https://stream01f.netpointcdn.com.br/tvcoopsc/aovivo/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.536686+00:00"
+      "last_seen": "2027-01-02T13:13:30.122939+00:00"
     },
     {
       "id": "8c587cb0c1c7f011",
@@ -26,7 +26,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/09/anime-tv.html",
       "stream_url": "https://stmv2.srvif.com/channel2/channel2/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:04.794955+00:00"
+      "last_seen": "2027-01-02T13:14:00.157113+00:00"
     },
     {
       "id": "f9ac7c75499778b6",
@@ -39,7 +39,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/12/geekdot.html",
       "stream_url": "https://stream.ichibansys.com:3764/hybrid/play.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:05.222584+00:00"
+      "last_seen": "2027-01-02T13:14:00.552090+00:00"
     },
     {
       "id": "5cd4dbf5293c4175",
@@ -53,7 +53,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/10/kanade.html",
       "stream_url": "https://static.kanade.cl/hls/kanade.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:17.330137+00:00"
+      "last_seen": "2027-01-02T13:15:08.338262+00:00"
     },
     {
       "id": "6562aa755a122746",
@@ -67,7 +67,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/02/loading-tv.html",
       "stream_url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:03.185833+00:00"
+      "last_seen": "2027-01-02T13:13:59.276917+00:00"
     },
     {
       "id": "b1de0b4f62b35cbf",
@@ -79,7 +79,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/10/otaku-sign-tv.html",
       "stream_url": "https://stmv1.srvif.com/anime/anime/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.192471+00:00"
+      "last_seen": "2027-01-02T13:13:44.140699+00:00"
     },
     {
       "id": "ea35317afcdcf0a1",
@@ -94,7 +94,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/10/web-tv-cr.html",
       "stream_url": "https://stmv1.paineldevideo.com.br/clagpl2/clagpl2/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:03.136182+00:00"
+      "last_seen": "2027-01-02T13:13:59.532721+00:00"
     },
     {
       "id": "9af1ee38ec440572",
@@ -109,7 +109,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/03/wording-tv.html",
       "stream_url": "https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:01.542367+00:00"
+      "last_seen": "2027-01-02T13:13:58.939925+00:00"
     },
     {
       "id": "ecb740c869c72505",
@@ -122,7 +122,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-aparecida.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:16.654667+00:00"
+      "last_seen": "2027-01-02T13:15:08.215985+00:00"
     },
     {
       "id": "5ea842a78d9a5781",
@@ -135,7 +135,7 @@
       "source_page": "https://www.olhosnatv.com.br/2024/02/1980-channel.html",
       "stream_url": "https://stmv2.srvif.com/channel2/channel2/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.681160+00:00"
+      "last_seen": "2027-01-02T13:13:18.752545+00:00"
     },
     {
       "id": "dfaa6b12ccdd1eaa",
@@ -149,7 +149,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/10/awtv.html",
       "stream_url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.447202+00:00"
+      "last_seen": "2027-01-02T13:12:52.147858+00:00"
     },
     {
       "id": "d8f30437054c8f05",
@@ -163,7 +163,7 @@
       "source_page": "https://www.olhosnatv.com.br/2024/06/bs-tv-online.html",
       "stream_url": "https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.416214+00:00"
+      "last_seen": "2027-01-02T13:13:06.376630+00:00"
     },
     {
       "id": "149075be94e51962",
@@ -177,7 +177,7 @@
       "source_page": "https://www.olhosnatv.com.br/2023/10/caravana-play.html",
       "stream_url": "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:55.928136+00:00"
+      "last_seen": "2027-01-02T13:12:53.361732+00:00"
     },
     {
       "id": "8b662d17bc68930a",
@@ -190,7 +190,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/08/channel-1.html",
       "stream_url": "https://stmv2.srvif.com/movies1/movies1/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.571191+00:00"
+      "last_seen": "2027-01-02T13:13:17.347039+00:00"
     },
     {
       "id": "9718f5bb8f4113ad",
@@ -203,7 +203,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/12/cine-catastrofe.html",
       "stream_url": "https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.603101+00:00"
+      "last_seen": "2027-01-02T13:13:17.375014+00:00"
     },
     {
       "id": "be027108258bf201",
@@ -216,7 +216,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/06/classique-tv.html",
       "stream_url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:03.538325+00:00"
+      "last_seen": "2027-01-02T13:13:59.526428+00:00"
     },
     {
       "id": "3403a45c2d043404",
@@ -229,7 +229,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/04/classique-tv-series.html",
       "stream_url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.277323+00:00"
+      "last_seen": "2027-01-02T13:13:30.467702+00:00"
     },
     {
       "id": "2f4b4c43ed98f789",
@@ -243,7 +243,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/05/rede-clone-tv.html",
       "stream_url": "https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.436694+00:00"
+      "last_seen": "2027-01-02T13:12:51.998965+00:00"
     },
     {
       "id": "d0e993437bb3d249",
@@ -256,7 +256,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/05/comedy-club.html",
       "stream_url": "https://video11.logicahost.com.br/comedyclub/comedyclub/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:03.090483+00:00"
+      "last_seen": "2027-01-02T13:14:57.867726+00:00"
     },
     {
       "id": "a602f58445aeb9cf",
@@ -271,7 +271,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/conexao-tv.html",
       "stream_url": "https://pop.uniquetv.com.br/hls/conexaotv.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:39.498742+00:00"
+      "last_seen": "2027-01-02T13:15:06.187852+00:00"
     },
     {
       "id": "562e27fed8305d40",
@@ -285,7 +285,7 @@
       "source_page": "https://www.olhosnatv.com.br/2023/02/grjngo.html",
       "stream_url": "https://amogonetworx-grjngo-1-eu.plex.wurl.tv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:04.016086+00:00"
+      "last_seen": "2027-01-02T13:13:59.788885+00:00"
     },
     {
       "id": "afa534a380aa194b",
@@ -299,7 +299,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/01/grjngo.html",
       "stream_url": "https://amogonetworx-grjngo-2-eu.plex.wurl.tv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:16.932106+00:00"
+      "last_seen": "2027-01-02T13:15:07.657001+00:00"
     },
     {
       "id": "496041f115c6a8d3",
@@ -315,7 +315,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/istv.html",
       "stream_url": "https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.386602+00:00"
+      "last_seen": "2027-01-02T13:12:52.473316+00:00"
     },
     {
       "id": "d5019f5fc0011a48",
@@ -328,7 +328,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/11/jetsons-tv.html",
       "stream_url": "https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:07.149568+00:00"
+      "last_seen": "2027-01-02T13:15:00.821837+00:00"
     },
     {
       "id": "54cc77a883c17ed2",
@@ -342,7 +342,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/liberdade-radio-e-tv.html",
       "stream_url": "https://stmv1.paineldevideo.com.br/liberdaderadioetv/liberdaderadioetv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:30.423268+00:00"
+      "last_seen": "2027-01-02T13:15:10.837709+00:00"
     },
     {
       "id": "cbaa9186ee5af616",
@@ -358,7 +358,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/03/lucas-tv.html",
       "stream_url": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.965875+00:00"
+      "last_seen": "2027-01-02T13:13:29.413857+00:00"
     },
     {
       "id": "8e1ddbcbcaf05622",
@@ -371,7 +371,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/02/nbx-tv-kids.html",
       "stream_url": "https://stmv4.voxtvhd.com.br/bnxkids/bnxkids/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:12.258108+00:00"
+      "last_seen": "2027-01-02T13:14:03.928000+00:00"
     },
     {
       "id": "15103546bd42992f",
@@ -385,7 +385,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/01/now-80s.html",
       "stream_url": "https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:18.698229+00:00"
+      "last_seen": "2027-01-02T13:15:08.860193+00:00"
     },
     {
       "id": "6e3926465143c151",
@@ -398,7 +398,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/05/os-detetives.html",
       "stream_url": "https://video11.logicahost.com.br/detetives/detetives/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:00.623259+00:00"
+      "last_seen": "2027-01-02T13:13:57.470670+00:00"
     },
     {
       "id": "2204f01e9e2b9c9f",
@@ -413,7 +413,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/06/rbtv.html",
       "stream_url": "https://redebrasileira.nuvemplay.live/hls/stream.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:10.566987+00:00"
+      "last_seen": "2027-01-02T13:14:03.377666+00:00"
     },
     {
       "id": "54b1c95857361a2c",
@@ -429,7 +429,7 @@
       "source_page": "https://www.olhosnatv.com.br/2024/10/rede-brasil-rbtv.html",
       "stream_url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.728721+00:00"
+      "last_seen": "2027-01-02T13:13:04.288696+00:00"
     },
     {
       "id": "78ffac1439ffb3d5",
@@ -445,7 +445,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/01/ngt.html",
       "stream_url": "https://isaocorp.cloudecast.com/ngt/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.827844+00:00"
+      "last_seen": "2027-01-02T13:13:55.322879+00:00"
     },
     {
       "id": "c5f18db457ddf8bb",
@@ -459,22 +459,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/rede-tv-mais.html",
       "stream_url": "https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:02.079211+00:00"
-    },
-    {
-      "id": "21d2195367f9f108",
-      "name": "REDE UTV BRASIL",
-      "categories": [
-        "Clássicos",
-        "Filmes",
-        "Seriados",
-        "Variedades"
-      ],
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpaPV7oyOaHFKyCZ3VZwHNGilY1_isqO9sfsa_dyK3IUK5fXOtSm-YG_6esfe3eQMQwyxdHRAOMQdxNezNlyoRJQ1mIT8udT7q9cofXW93fR6FI7_Lq7AxfG8eiUOlt36mdX3T1ftkAJQHldu12lvJ4NV2l_CMVvGkQb3hNgkKDsSCxUzVCQl2DsFMnl4/w200-h100/REDE%20UTV%20BRASIL.webp",
-      "source_page": "https://www.olhosnatv.com.br/2018/05/rede-utv.html",
-      "stream_url": "https://utvsite.acessaradios.com.br/utvsite/utvsite.stream/playlist.m3u8",
-      "active": true,
-      "last_seen": "2027-01-02T05:15:00.548934+00:00"
+      "last_seen": "2027-01-02T13:13:58.351021+00:00"
     },
     {
       "id": "1ee9509d19cf4430",
@@ -487,7 +472,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/retro-cartoon-desenhos-classicos.html",
       "stream_url": "https://stmv2.srvif.com/rcartoon/rcartoon/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.128848+00:00"
+      "last_seen": "2027-01-02T13:13:16.974695+00:00"
     },
     {
       "id": "fb64115f4dd8971c",
@@ -502,7 +487,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/06/reviva-tv.html",
       "stream_url": "https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.913002+00:00"
+      "last_seen": "2027-01-02T13:13:05.045016+00:00"
     },
     {
       "id": "5fcd1c16f84f7b0d",
@@ -517,7 +502,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/02/seven-tv.html",
       "stream_url": "https://stmv1.srvif.com/seventv/seventv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:07.163131+00:00"
+      "last_seen": "2027-01-02T13:15:00.792440+00:00"
     },
     {
       "id": "02239c102ea898ae",
@@ -532,7 +517,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/07/swt.html",
       "stream_url": "https://srv2.zcast.com.br/edgard4915/edgard4915/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.859447+00:00"
+      "last_seen": "2027-01-02T13:13:04.699704+00:00"
     },
     {
       "id": "de9a936d8eac3968",
@@ -545,7 +530,7 @@
       "source_page": "https://www.olhosnatv.com.br/2023/08/series-classic.html",
       "stream_url": "https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.188671+00:00"
+      "last_seen": "2027-01-02T13:13:05.116318+00:00"
     },
     {
       "id": "50793aeb3768b5a6",
@@ -560,7 +545,7 @@
       "source_page": "https://www.olhosnatv.com.br/2023/06/tela-brasil-tv.html",
       "stream_url": "https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.835660+00:00"
+      "last_seen": "2027-01-02T13:13:18.051843+00:00"
     },
     {
       "id": "2aa3935492a6ccf6",
@@ -575,7 +560,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/08/tv-100-caipira.html",
       "stream_url": "https://video10.logicahost.com.br/caipira/caipira/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:29.307508+00:00"
+      "last_seen": "2027-01-02T13:15:09.383436+00:00"
     },
     {
       "id": "63a16ff7bb3ac841",
@@ -589,7 +574,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tv-alianca.html",
       "stream_url": "https://video08.logicahost.com.br/alianca/alianca/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:00.559319+00:00"
+      "last_seen": "2027-01-02T13:13:50.510353+00:00"
     },
     {
       "id": "2eca2aea17308611",
@@ -604,23 +589,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/12/tv-aracati.html",
       "stream_url": "https://srt01.logicahost.com.br/kc_tvaracati/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.967106+00:00"
-    },
-    {
-      "id": "ecee6c8fd620b983",
-      "name": "TV BRASIL OESTE (Rede Brasil MT)",
-      "categories": [
-        "Clássicos",
-        "Filmes",
-        "Seriados",
-        "TVs Abertas",
-        "Variedades"
-      ],
-      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcO7_54r55auH_hNnRONbxf22hgTo2JFMLnaupMHmEtLvyRgy9c4CGN1C5WHzdgb_PPFXaVCV3u6yeQGUWmsogMkXgu-yZ0NzkGTULApJMGY9FAVboW45s_UQ5QXQht7JKvPgqZsXHVT1CW04oPlIAL0NSEj5c2Y8nhezoCQJ9tkZha2lKHbuMVdS_86s/s200/TV%20BRASIL%20OESTE%20-%20TBO.webp",
-      "source_page": "https://www.olhosnatv.com.br/2019/02/tv-brasil-oeste.html",
-      "stream_url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/chunklist_w635203776.m3u8",
-      "active": true,
-      "last_seen": "2027-01-02T05:15:57.646834+00:00"
+      "last_seen": "2027-01-02T13:13:18.250970+00:00"
     },
     {
       "id": "b55e9ca499ca148c",
@@ -634,7 +603,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-carioca-net.html",
       "stream_url": "https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:06.233144+00:00"
+      "last_seen": "2027-01-02T13:14:01.298205+00:00"
     },
     {
       "id": "5ea44ff92f17a345",
@@ -648,7 +617,7 @@
       "source_page": "https://www.olhosnatv.com.br/2024/08/tv-channel-network.html",
       "stream_url": "https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.717470+00:00"
+      "last_seen": "2027-01-02T13:13:04.390130+00:00"
     },
     {
       "id": "2da9d4a9e1e2041e",
@@ -662,7 +631,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/01/tv-clube-web.html",
       "stream_url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:02.028915+00:00"
+      "last_seen": "2027-01-02T13:13:58.426018+00:00"
     },
     {
       "id": "a13cefda6cb02c75",
@@ -676,7 +645,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/12/web-tv-classicos-do-cinema.html",
       "stream_url": "https://srv3.zcast.com.br/classicosdocinema/classicosdocinema/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.068777+00:00"
+      "last_seen": "2027-01-02T13:13:07.043156+00:00"
     },
     {
       "id": "4f4a60741df7af3b",
@@ -691,7 +660,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/10/tv-difusao.html",
       "stream_url": "https://tvdsite.redesuatv.com.br/tvdsite/tvdsite.stream/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:05.730514+00:00"
+      "last_seen": "2027-01-02T13:14:01.164596+00:00"
     },
     {
       "id": "7e57881477597dff",
@@ -706,7 +675,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/06/tv-goitaca.html",
       "stream_url": "https://video01.brascast.com/david7639/david7639/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:42.418792+00:00"
+      "last_seen": "2027-01-02T13:15:12.823812+00:00"
     },
     {
       "id": "919713f83096fea8",
@@ -721,7 +690,7 @@
       "source_page": "https://www.olhosnatv.com.br/2023/04/tv-gru-web.html",
       "stream_url": "https://stmv7.samcast.com.br/rogerio1505/rogerio1505/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:09.784246+00:00"
+      "last_seen": "2027-01-02T13:14:03.428263+00:00"
     },
     {
       "id": "08d279773bec3ca8",
@@ -736,7 +705,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/03/tv-latinasat.html",
       "stream_url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.248974+00:00"
+      "last_seen": "2027-01-02T13:13:30.110539+00:00"
     },
     {
       "id": "e2a87f3f3dbf96ad",
@@ -751,7 +720,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-mais-brasil.html",
       "stream_url": "https://stmv8.samcast.com.br/tvmaisbrasil/tvmaisbrasil/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.086450+00:00"
+      "last_seen": "2027-01-02T13:13:42.516883+00:00"
     },
     {
       "id": "bece65a869011f20",
@@ -767,7 +736,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-marajoara.html",
       "stream_url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:01.194783+00:00"
+      "last_seen": "2027-01-02T13:13:58.500474+00:00"
     },
     {
       "id": "19a72a2f96be5b30",
@@ -781,7 +750,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/05/tv-marcheti.html",
       "stream_url": "https://stmv1.samcast.com.br/junior4319/junior4319/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:36.376433+00:00"
+      "last_seen": "2027-01-02T13:15:11.435075+00:00"
     },
     {
       "id": "fdd34e556434921b",
@@ -797,7 +766,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tv-marrecas.html",
       "stream_url": "https://video03.logicahost.com.br/tvmarrecas/tvmarrecas/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:05.725817+00:00"
+      "last_seen": "2027-01-02T13:14:59.854147+00:00"
     },
     {
       "id": "b801a503e7b15ca5",
@@ -811,7 +780,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/02/tv-miura.html",
       "stream_url": "https://painel.169-58-215-13.nip.io/tv/tv-miura/aovivo.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:02.843562+00:00"
+      "last_seen": "2027-01-02T13:13:59.110700+00:00"
     },
     {
       "id": "5761b3264b0fe881",
@@ -826,7 +795,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-mon.html",
       "stream_url": "https://video10.logicahost.com.br/tvmon/tvmon/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:02.249781+00:00"
+      "last_seen": "2027-01-02T13:14:56.856484+00:00"
     },
     {
       "id": "329fcac07ec78c04",
@@ -842,7 +811,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/04/tv-nbt.html",
       "stream_url": "https://stmv2.srvif.com/nortebrtv/nortebrtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.906450+00:00"
+      "last_seen": "2027-01-02T13:13:42.420811+00:00"
     },
     {
       "id": "ca1af63287fd5f91",
@@ -857,7 +826,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/08/tv-pompeia.html",
       "stream_url": "https://stmv1.srvif.com/ferrera/ferrera/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.801383+00:00"
+      "last_seen": "2027-01-02T13:13:54.967364+00:00"
     },
     {
       "id": "b6667c55e104069b",
@@ -872,7 +841,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/06/tv-potengi.html",
       "stream_url": "https://stmv1.samcast.com.br/jeova3318/jeova3318/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:03.704710+00:00"
+      "last_seen": "2027-01-02T13:13:59.682937+00:00"
     },
     {
       "id": "6ec4e50f21f675ef",
@@ -887,7 +856,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tv-profissao.html",
       "stream_url": "https://cdn.mbcbrasil.tv.br/tvprofissao_web/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:13.447547+00:00"
+      "last_seen": "2027-01-02T13:15:07.667888+00:00"
     },
     {
       "id": "9724017abe011016",
@@ -902,7 +871,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/03/tv-santa.html",
       "stream_url": "https://video04.logicahost.com.br/tvsanta/tvsanta/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.971548+00:00"
+      "last_seen": "2027-01-02T13:13:50.278460+00:00"
     },
     {
       "id": "2f90618f6c183e21",
@@ -917,7 +886,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/05/tv-sonata.html",
       "stream_url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.438197+00:00"
+      "last_seen": "2027-01-02T13:12:52.043386+00:00"
     },
     {
       "id": "fd5b98d17b17c01c",
@@ -931,7 +900,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/07/tv-web-sao-luis-canoas-rs.html",
       "stream_url": "https://stmv1.samcast.com.br/enei9364/enei9364/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.537595+00:00"
+      "last_seen": "2027-01-02T13:13:30.958448+00:00"
     },
     {
       "id": "9175c60790da5010",
@@ -945,7 +914,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tvc-ourinhos.html",
       "stream_url": "https://video01.logicahost.com.br/tvcourinhos/tvcourinhos/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:51.786472+00:00"
+      "last_seen": "2027-01-02T13:15:06.396351+00:00"
     },
     {
       "id": "dd4fe39b3108a7ac",
@@ -960,7 +929,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/uno-tv.html",
       "stream_url": "https://unotvstreaming.nuvemplay.live/hls/stream.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:25.889267+00:00"
+      "last_seen": "2027-01-02T13:15:04.262407+00:00"
     },
     {
       "id": "dd7a872fedd22d1d",
@@ -973,7 +942,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/07/vintage-tv.html",
       "stream_url": "https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:05.763428+00:00"
+      "last_seen": "2027-01-02T13:14:59.768734+00:00"
     },
     {
       "id": "225ca7651e82216a",
@@ -987,7 +956,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/viva-web-tv.html",
       "stream_url": "https://video01.brascast.com/cypriano46326/cypriano46326/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:38.452426+00:00"
+      "last_seen": "2027-01-02T13:15:05.288531+00:00"
     },
     {
       "id": "e58670778209624a",
@@ -1002,7 +971,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/01/western-bound.html",
       "stream_url": "https://ime-wbpo.otteravision.com/ime/wbpo/wbpo1080p.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:41.921087+00:00"
+      "last_seen": "2027-01-02T13:15:12.490119+00:00"
     },
     {
       "id": "eaa29b5649626088",
@@ -1016,7 +985,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/01/xtreme-tv.html",
       "stream_url": "https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.330041+00:00"
+      "last_seen": "2027-01-02T13:13:05.611419+00:00"
     },
     {
       "id": "db66d05ea5c8a8e2",
@@ -1029,7 +998,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/gospel-cartoon.html",
       "stream_url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:56.639343+00:00"
+      "last_seen": "2027-01-02T13:14:04.542017+00:00"
     },
     {
       "id": "863bae57506566e5",
@@ -1043,7 +1012,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/06/mi-tv.html",
       "stream_url": "https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:11.903707+00:00"
+      "last_seen": "2027-01-02T13:14:03.925379+00:00"
     },
     {
       "id": "2d612e707110b4b0",
@@ -1055,7 +1024,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/10/rede-mundo-tv-sp.html",
       "stream_url": "https://cdn.br10.sbs/memfs/db7562c5-6ba7-47a3-9c0c-ca6cf779ac62.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:55.152667+00:00"
+      "last_seen": "2027-01-02T13:16:11.311458+00:00"
     },
     {
       "id": "2f7003850d0d4f77",
@@ -1068,7 +1037,7 @@
       "source_page": "https://www.olhosnatv.com.br/2024/07/tv-cultura.html",
       "stream_url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8?vhost=player-tvcultura.stream.uol.com.br",
       "active": true,
-      "last_seen": "2027-01-02T05:15:00.705791+00:00"
+      "last_seen": "2027-01-02T13:13:56.604325+00:00"
     },
     {
       "id": "643a4c7faf4bf1c9",
@@ -1080,7 +1049,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/11/cazetv.html",
       "stream_url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.526041+00:00"
+      "last_seen": "2027-01-02T13:13:17.194578+00:00"
     },
     {
       "id": "73a1f9b4b0a1ace6",
@@ -1093,7 +1062,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/rit-tv.html",
       "stream_url": "https://stream.ecast.com.br/rit-tv/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:31.436760+00:00"
+      "last_seen": "2027-01-02T13:15:10.688061+00:00"
     },
     {
       "id": "6396df51cded3fa0",
@@ -1105,7 +1074,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/10/adrenalina-pura-tv.html",
       "stream_url": "https://amg00740-sofa-amg00740c7-tcl-us-7126.playouts.now.amagi.tv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:08.604172+00:00"
+      "last_seen": "2027-01-02T13:14:02.506766+00:00"
     },
     {
       "id": "075bd0c652526ccc",
@@ -1118,7 +1087,7 @@
       "source_page": "https://www.olhosnatv.com.br/2024/07/auge-tv.html",
       "stream_url": "https://video01.logicahost.com.br/canalaugetv/canalaugetv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:29.642007+00:00"
+      "last_seen": "2027-01-02T13:15:09.732794+00:00"
     },
     {
       "id": "1ef104c063d9e75e",
@@ -1131,7 +1100,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/brks-tv.html",
       "stream_url": "https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:13.105533+00:00"
+      "last_seen": "2027-01-02T13:15:03.465735+00:00"
     },
     {
       "id": "7a9969869a381c93",
@@ -1143,7 +1112,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/cine-play.html",
       "stream_url": "https://painel.cineplaytv.help/live/live.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:51.402652+00:00"
+      "last_seen": "2027-01-02T13:15:44.813449+00:00"
     },
     {
       "id": "091e45e3bd555124",
@@ -1156,7 +1125,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/01/jovem-total-tv.html",
       "stream_url": "https://stmv1.liveplushd.com.br/jovemtotaltv/jovemtotaltv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:13.263466+00:00"
+      "last_seen": "2027-01-02T13:14:05.288832+00:00"
     },
     {
       "id": "f144375975489fd9",
@@ -1169,7 +1138,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/ja-viu-tv.html",
       "stream_url": "https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:13.927397+00:00"
+      "last_seen": "2027-01-02T13:15:04.408970+00:00"
     },
     {
       "id": "10b5688c4b85997c",
@@ -1183,7 +1152,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/mbc-brasil.html",
       "stream_url": "https://cdn.mbcbrasil.tv.br/mbc_web/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:01.877491+00:00"
+      "last_seen": "2027-01-02T13:13:57.904802+00:00"
     },
     {
       "id": "82e4d0203e979ec6",
@@ -1195,7 +1164,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/mega-one-tv.html",
       "stream_url": "https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:05.772352+00:00"
+      "last_seen": "2027-01-02T13:13:36.285689+00:00"
     },
     {
       "id": "93ed3aebf20303a7",
@@ -1207,7 +1176,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/01/moviesphere-brazil.html",
       "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178",
       "active": true,
-      "last_seen": "2027-01-02T05:15:02.394257+00:00"
+      "last_seen": "2027-01-02T13:13:59.132728+00:00"
     },
     {
       "id": "83c2708150264043",
@@ -1221,7 +1190,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/nbx-tv.html",
       "stream_url": "https://stmv7.voxtvhd.com.br/nbxtv/nbxtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:01.518486+00:00"
+      "last_seen": "2027-01-02T13:14:55.983250+00:00"
     },
     {
       "id": "3a3f2627fe9b37bf",
@@ -1233,7 +1202,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/02/runtime.html",
       "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153",
       "active": true,
-      "last_seen": "2027-01-02T05:16:07.604428+00:00"
+      "last_seen": "2027-01-02T13:15:01.359647+00:00"
     },
     {
       "id": "26b0cf4085ee011d",
@@ -1245,7 +1214,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/04/runtime-acao.html",
       "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552",
       "active": true,
-      "last_seen": "2027-01-02T05:15:05.282545+00:00"
+      "last_seen": "2027-01-02T13:14:00.622006+00:00"
     },
     {
       "id": "7c945073a54dd1f6",
@@ -1257,7 +1226,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/04/runtime-cine-espanto.html",
       "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4865",
       "active": true,
-      "last_seen": "2027-01-02T05:16:06.825610+00:00"
+      "last_seen": "2027-01-02T13:15:00.388305+00:00"
     },
     {
       "id": "ea5d828238a565e6",
@@ -1269,7 +1238,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/04/runtime-crime.html",
       "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4864",
       "active": true,
-      "last_seen": "2027-01-02T05:17:25.746791+00:00"
+      "last_seen": "2027-01-02T13:15:08.897805+00:00"
     },
     {
       "id": "d4252b2e4c663085",
@@ -1281,7 +1250,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/01/sessao-trash.html",
       "stream_url": "https://amg00711-zylo-amg00711c12-plex-us-8636.playouts.now.amagi.tv/playlist1080p.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:03.012242+00:00"
+      "last_seen": "2027-01-02T13:14:58.566655+00:00"
     },
     {
       "id": "1e3dadb328ddf0b7",
@@ -1294,7 +1263,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/12/top-mix-tv-filmes.html",
       "stream_url": "https://video01.logicahost.com.br/topmixtvfilmes/topmixtvfilmes/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:51.920657+00:00"
+      "last_seen": "2027-01-02T13:15:06.769583+00:00"
     },
     {
       "id": "4f68ad5624322579",
@@ -1307,7 +1276,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/07/tv-cidade-brasil.html",
       "stream_url": "https://stmv2.samcast.com.br/tvcidadebrasil/tvcidadebrasil/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:17.322981+00:00"
+      "last_seen": "2027-01-02T13:15:08.427876+00:00"
     },
     {
       "id": "5dad0c853c296cac",
@@ -1320,7 +1289,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/09/tv-cidade-nova.html",
       "stream_url": "https://stmv1.srvif.com/tvcn/tvcn/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:04.251432+00:00"
+      "last_seen": "2027-01-02T13:15:06.628987+00:00"
     },
     {
       "id": "8e2bd79423308a67",
@@ -1334,7 +1303,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/02/tv-explosao-fm.html",
       "stream_url": "https://srv3.zcast.com.br/edson6164/edson6164/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:08.977373+00:00"
+      "last_seen": "2027-01-02T13:14:02.596588+00:00"
     },
     {
       "id": "6b3fc21eebbf307a",
@@ -1347,7 +1316,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tv-imjc.html",
       "stream_url": "https://stmv7.voxtvhd.com.br/tvimjc/tvimjc/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:42.557630+00:00"
+      "last_seen": "2027-01-02T13:15:13.367165+00:00"
     },
     {
       "id": "4ad87a27edd7473f",
@@ -1359,7 +1328,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-jsid.html",
       "stream_url": "https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:04.901469+00:00"
+      "last_seen": "2027-01-02T13:14:00.639216+00:00"
     },
     {
       "id": "403f7f6e0a5e5e78",
@@ -1373,7 +1342,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/11/tv-manchete.html",
       "stream_url": "https://stmv3.voxtvhd.com.br/tvrtv/tvrtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:43.933043+00:00"
+      "last_seen": "2027-01-02T13:15:19.199793+00:00"
     },
     {
       "id": "0ef35c706da84922",
@@ -1386,7 +1355,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/01/tv-nbn.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:02.852072+00:00"
+      "last_seen": "2027-01-02T13:13:58.904683+00:00"
     },
     {
       "id": "94acccfb821b2e3f",
@@ -1401,7 +1370,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/04/tv-one.html",
       "stream_url": "https://video02.logicahost.com.br/tvone/tvone/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.827786+00:00"
+      "last_seen": "2027-01-02T13:13:31.610139+00:00"
     },
     {
       "id": "1447de8504eb5e43",
@@ -1414,7 +1383,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tvs-brasil.html",
       "stream_url": "https://video01.brascast.com/rede1220/rede1220/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:11.390184+00:00"
+      "last_seen": "2027-01-02T13:14:04.058376+00:00"
     },
     {
       "id": "32a64a75b7e4394b",
@@ -1427,7 +1396,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/02/mais-tv-brasil.html",
       "stream_url": "https://v2.cloudecast.com/maistv/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:04.657582+00:00"
+      "last_seen": "2027-01-02T13:15:07.210834+00:00"
     },
     {
       "id": "2f9b1b17bee9c8c1",
@@ -1440,7 +1409,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/01/retro-music-television.html",
       "stream_url": "https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:05.987279+00:00"
+      "last_seen": "2027-01-02T13:14:01.428650+00:00"
     },
     {
       "id": "9048fd3bb80768d6",
@@ -1453,7 +1422,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/04/retro-plus-tv.html",
       "stream_url": "https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:04.556175+00:00"
+      "last_seen": "2027-01-02T13:14:00.510318+00:00"
     },
     {
       "id": "5405e5d3a0acee0c",
@@ -1465,7 +1434,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/09/tv-jovem-pan-news.html",
       "stream_url": "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist720-p.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:06.317341+00:00"
+      "last_seen": "2027-01-02T13:14:59.944258+00:00"
     },
     {
       "id": "0c7d514954f1c925",
@@ -1478,7 +1447,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/record-news.html",
       "stream_url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5431",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.200636+00:00"
+      "last_seen": "2027-01-02T13:13:43.036959+00:00"
     },
     {
       "id": "897ee6d6dcc5d2b5",
@@ -1491,7 +1460,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-band-pa.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:00.060852+00:00"
+      "last_seen": "2027-01-02T13:13:56.895015+00:00"
     },
     {
       "id": "1205879b05e68986",
@@ -1504,7 +1473,7 @@
       "source_page": "https://www.olhosnatv.com.br/2023/04/rede-tv-parana.html",
       "stream_url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.707545+00:00"
+      "last_seen": "2027-01-02T13:13:44.474492+00:00"
     },
     {
       "id": "17ad7d2e3c0cdd04",
@@ -1517,7 +1486,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/rede-tv-tocantins.html",
       "stream_url": "https://5ad482a77183d.streamlock.net/administrativoredetvto.com.br/administrativoredetvto.com.br/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:06.876220+00:00"
+      "last_seen": "2027-01-02T13:14:02.058666+00:00"
     },
     {
       "id": "0e03fbca7b3c9020",
@@ -1530,7 +1499,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/03/sbt.html",
       "stream_url": "https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.095652+00:00"
+      "last_seen": "2027-01-02T13:12:54.421387+00:00"
     },
     {
       "id": "fecb489d4cc6de57",
@@ -1543,7 +1512,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/01/tv-a-critica.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:54.962727+00:00"
+      "last_seen": "2027-01-02T13:16:12.823141+00:00"
     },
     {
       "id": "3a197556ba911225",
@@ -1556,7 +1525,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/09/tv-amplitude-juara-record-mt.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:56.149505+00:00"
+      "last_seen": "2027-01-02T13:12:51.968958+00:00"
     },
     {
       "id": "4712d0f3a875ab82",
@@ -1569,7 +1538,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/04/record-tv-mt-tv-amplitude.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:57.778116+00:00"
+      "last_seen": "2027-01-02T13:13:19.458012+00:00"
     },
     {
       "id": "9e16e0b9c2431c44",
@@ -1582,7 +1551,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/03/band-tv-arapuan-pb.html",
       "stream_url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:00.985415+00:00"
+      "last_seen": "2027-01-02T13:13:58.338861+00:00"
     },
     {
       "id": "3ddcddb3133eed2e",
@@ -1595,7 +1564,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-aratu.html",
       "stream_url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.318819+00:00"
+      "last_seen": "2027-01-02T13:13:47.056977+00:00"
     },
     {
       "id": "aa53c8ff221a4354",
@@ -1608,7 +1577,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/06/tv-brasil-2.html",
       "stream_url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:08.060372+00:00"
+      "last_seen": "2027-01-02T13:14:03.091468+00:00"
     },
     {
       "id": "bda851004b10210f",
@@ -1621,7 +1590,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/08/tv-cidade-verde.html",
       "stream_url": "https://stmv1.transmissaodigital.com/tvcidadeverde/tvcidadeverde/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:59.483394+00:00"
+      "last_seen": "2027-01-02T13:13:48.784504+00:00"
     },
     {
       "id": "8b273db7d2751cd9",
@@ -1634,7 +1603,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tv-conquista.html",
       "stream_url": "https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:14:58.535665+00:00"
+      "last_seen": "2027-01-02T13:13:34.209743+00:00"
     },
     {
       "id": "c16db87291ba3609",
@@ -1645,9 +1614,9 @@
       ],
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgN9HayUg7KwsJ_5CxSMrM71Lgon-b5V2LDord0GpYomfsXIpdL8jgBu7xCqA3kMf9vFL4h8aLw9QN3UyHIhNIKU6HFotGwvoPpjHrWdZG8RbMub4Dw1Ug7QAsTSfzdEWVAr3BWRKuicNxlCk1cb6cxShjFKNG4s_UX3vMmGcqwUJemuCZxgq4b2gG_Rdw/w200-h100/TV%20GAZETA.webp",
       "source_page": "https://www.olhosnatv.com.br/2018/09/tv-gazeta.html",
-      "stream_url": "https://cdndirector.dailymotion.com/cdn/live/video/x9xwtpy.m3u8?sec=dWmnLM31EaBWpSWXvXFZ3dc5mX8WtdoOcgY6kke_p3uXxs8sxUWDXlPccVlLqPbadhV8ZnnhNn4-4hI5nK6aCA",
+      "stream_url": "https://cdndirector.dailymotion.com/cdn/live/video/x9xwtpy.m3u8?sec=dWmnLM31EaBWpSWXvXFZ3W9-qCvx0laHzVcVKYeQaD04buEqNF0awFJBGGAdEfPJv4ywTKEci7nzr4Y3bedJmw",
       "active": true,
-      "last_seen": "2027-01-02T05:16:05.415695+00:00"
+      "last_seen": "2027-01-02T13:14:59.417649+00:00"
     },
     {
       "id": "cf1d0f5e2530b9ff",
@@ -1660,7 +1629,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/08/tv-guajara.html",
       "stream_url": "https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:03.829073+00:00"
+      "last_seen": "2027-01-02T13:14:00.100590+00:00"
     },
     {
       "id": "487239f88c3f49ab",
@@ -1673,7 +1642,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/12/tv-meio-norte.html",
       "stream_url": "https://isaocorp.cloudecast.com/redemeio/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:15:07.048088+00:00"
+      "last_seen": "2027-01-02T13:14:02.104450+00:00"
     },
     {
       "id": "32da2dd69c7aee5c",
@@ -1686,7 +1655,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/01/rede-tv-pi.html",
       "stream_url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/chunklist_w1178400659.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:06.736139+00:00"
+      "last_seen": "2027-01-02T13:15:00.397164+00:00"
     },
     {
       "id": "86bdffe595cd4c48",
@@ -1699,7 +1668,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/rede-tv-rs.html",
       "stream_url": "https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:26.746022+00:00"
+      "last_seen": "2027-01-02T13:15:05.008701+00:00"
     },
     {
       "id": "1eb220a61f867419",
@@ -1712,7 +1681,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/12/tv-gazeta-sp-tvc-aracatuba.html",
       "stream_url": "https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:16.832051+00:00"
+      "last_seen": "2027-01-02T13:15:07.792674+00:00"
     },
     {
       "id": "9f8e5b5ff7953449",
@@ -1724,7 +1693,7 @@
       "source_page": "https://www.olhosnatv.com.br/2021/01/play-tv.html",
       "stream_url": "https://isaocorp.cloudecast.com/playtv/index.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:49.042122+00:00"
+      "last_seen": "2027-01-02T13:15:31.999144+00:00"
     },
     {
       "id": "aa3739b088670b54",
@@ -1736,7 +1705,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/rede-sdp-tv.html",
       "stream_url": "https://video01.brascast.com/rede8652/rede8652/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:57.014135+00:00"
+      "last_seen": "2027-01-02T13:16:13.898194+00:00"
     },
     {
       "id": "6fd00a70410675fb",
@@ -1748,7 +1717,7 @@
       "source_page": "https://www.olhosnatv.com.br/2022/06/rede-virtual-tv.html",
       "stream_url": "https://video03.logicahost.com.br/redevirtualtv/redevirtualtv/chunklist_w757130630.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:54.629034+00:00"
+      "last_seen": "2027-01-02T13:16:10.961767+00:00"
     },
     {
       "id": "6e50ead37df9249a",
@@ -1760,7 +1729,7 @@
       "source_page": "https://www.olhosnatv.com.br/2018/05/tv-luzilandia.html",
       "stream_url": "https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:41.938325+00:00"
+      "last_seen": "2027-01-02T13:15:12.068483+00:00"
     },
     {
       "id": "22b0a2f0cc1c0418",
@@ -1772,7 +1741,7 @@
       "source_page": "https://www.olhosnatv.com.br/2025/02/tv-mania.html",
       "stream_url": "https://stmv2.painelvideocast.com.br/2898/2898/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:08.141461+00:00"
+      "last_seen": "2027-01-02T13:15:02.541643+00:00"
     },
     {
       "id": "beda63e323982fb5",
@@ -1784,7 +1753,7 @@
       "source_page": "https://www.olhosnatv.com.br/2026/08/tv-vale-do-uruara.html",
       "stream_url": "https://stmv8.samcast.com.br/valeradiowebtv/valeradiowebtv/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:59.128452+00:00"
+      "last_seen": "2027-01-02T13:16:16.771425+00:00"
     },
     {
       "id": "34067712fe6f1a1b",
@@ -1796,7 +1765,7 @@
       "source_page": "https://www.olhosnatv.com.br/2019/08/tvm-para.html",
       "stream_url": "https://video09.logicahost.com.br/tvmpara/tvmpara/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:16:06.059461+00:00"
+      "last_seen": "2027-01-02T13:14:59.107298+00:00"
     },
     {
       "id": "73a104bcf4ecefed",
@@ -1808,7 +1777,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/05/vrt-channel.html",
       "stream_url": "https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:38.466732+00:00"
+      "last_seen": "2027-01-02T13:15:11.978069+00:00"
     },
     {
       "id": "97dcf91abd191edf",
@@ -1820,7 +1789,7 @@
       "source_page": "https://www.olhosnatv.com.br/2020/03/web-tv-cidade-janauba.html",
       "stream_url": "https://video01.brascast.com/joao5713/joao5713/playlist.m3u8",
       "active": true,
-      "last_seen": "2027-01-02T05:17:29.403233+00:00"
+      "last_seen": "2027-01-02T13:15:09.772521+00:00"
     }
   ]
 }
